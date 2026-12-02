@@ -1,0 +1,5 @@
+- [CJD](obsidian://open?vault=CJD)
+- [DSA](obsidian://open?vault=studywithme_DSA)
+- [HLD](obsidian://open?vault=studywithme_HLD)
+- [Job](obsidian://open?vault=JobDecode)
+- [LLD](obsidian://open?vault=studywithme_LLD_Theory)
